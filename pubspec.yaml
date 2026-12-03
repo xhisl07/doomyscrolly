@@ -1,0 +1,37 @@
+name: doomscroll_blocker
+description: "Blocks Instagram Reels, Explore, and YouTube to prevent doomscrolling."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  flutter_animate: ^4.5.0
+  haptic_feedback: ^0.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 800

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doomscroll Blocker</string>
+    <string name="accessibility_service_description">Blocks Instagram Reels, YouTube, and addictive content by detecting and covering specific UI elements</string>
+    <string name="overlay_permission_title">Display Over Other Apps</string>
+    <string name="overlay_permission_message">Allow Doomscroll Blocker to display overlays on Instagram and YouTube to block Reels and other addictive content</string>
+    <string name="accessibility_permission_title">Accessibility Permission</string>
+    <string name="accessibility_permission_message">Grant accessibility permission to detect and block Instagram Reels, YouTube videos, and For You page content</string>
+    <string name="usage_stats_permission_title">Usage Stats Permission</string>
+    <string name="usage_stats_permission_message">Allow monitoring app usage to instantly close YouTube when opened</string>
+</resources>
